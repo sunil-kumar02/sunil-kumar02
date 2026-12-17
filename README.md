@@ -3,7 +3,7 @@
 
 <img align="right" alt="coding" width="400" src="https://miro.medium.com/max/1400/1*lhOax3cZATGZwEhG0uTYRA.gif">
 
-- 🔭 Currently working at **Snapdeal** as a **Software Engineer**
+- 🔭 Currently working at **Snapdeal** as a **Software Engineer in Test**
 
 - 🧪 Software Development Engineer in Test (SDET) with 2.8+ years of experience in web, mobile, and API testing.
 Skilled in Java, Selenium WebDriver, Appium, REST Assured, TestNG, and CI/CD automation using Jenkins.
