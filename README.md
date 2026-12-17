@@ -5,11 +5,20 @@
 
 - 🔭 Currently working at **Snapdeal** as a **Software Engineer**
 
-- 🧪 I am currently working as an Software Developer building scalable applications using Java, Spring Boot, REST APIs, and SQL,SOA ,with strong fundamentals in DSA,Redis, OOP, and system design. Proven problem-solving skills with hands-on experience in Git, debugging, and collaborating in Agile
+- 🧪 Software Development Engineer in Test (SDET) with 2.8+ years of experience in web, mobile, and API testing.
+Skilled in Java, Selenium WebDriver, Appium, REST Assured, TestNG, and CI/CD automation using Jenkins.
+Experienced in designing test scenarios, developing automation scripts, API validation, regression testing, and
+debugging. Built an AI-powered QA Agent using LLMs to streamline test case generation.
 
-- 💻 Built full-stack projects like [FlipCommerce](https://github.com/sunil-kumar02/FlipCommerce.git) and [Dosify](https://github.com/sunil-kumar02/Dosify)
-
-- 🌱 Skilled in **Java,python, Data Structures & Algorithms, Spring Boot,DSA,Redis, OOP,microservices,AWS and system design etc.**
+- 🌱 Skilled in **Developed end-to-end Android and iOS UI automation using Appium, Selenium WebDriver, and Java, covering Login, Search,
+Cart, Product Listing, Checkout, and Orders workflows.
+• Automated REST APIs using REST Assured, Java, and Postman, validating status codes, response payloads, headers, business
+rules, and service integrations, reducing manual testing effort by 70%.
+• Integrated automation suites with Jenkins CI/CD pipelines to enable continuous testing and faster release cycles.
+• Performed manual testing, test case execution, defect reporting, and bug tracking using Jira, along with network debugging
+using Charles Proxy.
+• Leveraged GenAI tools and AI agents to accelerate test case creation and automation development, improving productivity by
+60%.**
 
 - 👨‍💻 Explore all of my projects [here](https://github.com/sunil-kumar02?tab=repositories)
 
