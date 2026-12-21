@@ -1,7 +1,11 @@
-<h1 align="center">Hi 👋, I'm Sunil Kumar Patel</h1>
-<h3 align="center">SDET | Test Automation | API Testing | AI-Powered QA</h3>
 <p align="center">
-  <em>I build automation that catches bugs before users do, and I use GenAI to make QA faster.</em>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:00c9a7&height=180&section=header&text=Sunil%20Kumar%20Patel&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=SDET%20%7C%20Test%20Automation%20%7C%20API%20Testing%20%7C%20AI-Powered%20QA&descSize=16&descAlignY=60" alt="Header" />
+</p>
+
+<h3 align="center">🟢 Open to Referrals & Full-time Opportunities – SDET / QA Automation/Manual</h3>
+
+<p align="center">
+  <em>I build reliable automation frameworks that catch bugs before users do, and I leverage GenAI to accelerate QA.</em>
 </p>
 
 <p align="center">
@@ -9,79 +13,106 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Open_to-Referrals_and_Opportunities-brightgreen?style=for-the-badge" alt="Open to Referrals and Opportunities" />
-</p>
-
-<p align="center">
   <a href="https://www.linkedin.com/in/sunil-kumar-012a53218/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:105sunil2000@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://drive.google.com/file/d/1MgbjsCZ17Uvfg4mKfTSx79kh4pk6uNIY/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-View-orange?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume" /></a>
+<a href="mailto:105sunil2000@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>  <a href="https://drive.google.com/file/d/18wz10zb8wknQWiD8sDMjqrZVrmSSLBqf/view?usp=drivesdk"><img src="https://img.shields.io/badge/Resume-View-FF8C00?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume" /></a>
 </p>
 
 ---
 
-## 🧑‍💻 About Me
+## 🔵 About Me
 
-SDET with **2.8+ years** of experience in web, mobile, and API testing. I currently work at **Snapdeal** (May 2024 – Present). I design test strategies, build automation frameworks, validate APIs, run regression suites, and debug issues across the stack.
+SDET with **2.10+ years** of hands-on experience in **Web, Mobile, and API Automation**.
 
-## 📊 Impact at a Glance
+Currently working at **Snapdeal** (May 2024 – Present), where I:
+- Design, develop, and maintain automation frameworks using **Selenium, Appium, and REST Assured**
+- Reduced manual testing effort by **~60%** through robust API automation
+- Built GenAI-powered test case generation that improved productivity by **~60%**
+- Perform end-to-end testing across Web, Mobile, and Backend services
+- Integrate automation suites with **Jenkins** and contribute to CI/CD pipelines
+- Collaborate with developers for root cause analysis and faster defect resolution
 
-| Area | Result |
-|---|---|
-| API automation (REST Assured, Postman) | ~70% less manual testing effort |
-| GenAI-driven test creation | ~60% higher productivity |
-| Experience | 2.8+ years across web, mobile, and API |
-| Open to | SDET / QA Automation roles and referrals |
+**📍 Location:** India (Open to relocate)  
+**⏱️ Notice Period:** 30
+**📫 Email:** 105sunil2000@gmail.com  
+**🔗 LinkedIn:** [linkedin.com/in/sunil-kumar-012a53218](https://www.linkedin.com/in/sunil-kumar-012a53218/)
+
+---
+
+## 🟠 Impact at a Glance
+
+| Area                              | Result                          |
+|-----------------------------------|---------------------------------|
+| API Automation (REST Assured)     | ~70% less manual testing effort |
+| GenAI-driven Test Creation        | ~60% higher productivity        |
+| Overall Experience                | 2.10+ years                |
+| Domains                           | E-commerce (Snapdeal)           |
+| Open to                           | SDET / QA Automation roles      |
+
+---
 
 ## 🚀 Featured Projects
 
 ### 🤖 [AI QA Testing Agent](https://github.com/sunil-kumar02/AI_QA_Testing_Agent)
-An LLM-based agent that uses prompt engineering to turn plain requirements into functional, negative, and edge-case test cases.
+An LLM-based agent that converts plain English requirements into functional, negative, boundary, and edge-case test cases using prompt engineering.
+
+**Tech:** Python, LLMs, Prompt Engineering
 
 ### 🌐 [AI Web Mobile API Monitor](https://github.com/sunil-kumar02/AIWebMobileAPIMonitor)
-A monitoring project that covers web, mobile, and API layers in one place.
-- Tracks health and behavior across web, mobile, and API
-- AI-assisted analysis of results and failures
-- Built for CI use, with clear and actionable reports
+A unified monitoring solution that covers Web, Mobile, and API layers with AI-assisted failure analysis and CI-friendly reports.
 
 ### 📈 Global API Performance Monitoring
-A REST Assured framework that records response times and computes average, P90, P95, and P99 latency.
+REST Assured based framework that captures response times and calculates Average, P90, P95, and P99 latency metrics.
 
 ---
 
 ## 🛠️ Tech Stack
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white" alt="Selenium" />
-  <img src="https://img.shields.io/badge/Appium-EE376D?style=flat-square" alt="Appium" />
-  <img src="https://img.shields.io/badge/TestNG-FF6F00?style=flat-square" alt="TestNG" />
-  <img src="https://img.shields.io/badge/Cucumber-23D96C?style=flat-square" alt="Cucumber" />
-  <img src="https://img.shields.io/badge/REST_Assured-6DB33F?style=flat-square" alt="REST Assured" />
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" alt="Postman" />
-  <img src="https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white" alt="Jenkins" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/BrowserStack-E4512B?style=flat-square" alt="BrowserStack" />
-  <img src="https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white" alt="Jira" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white" alt="Selenium" />
+  <img src="https://img.shields.io/badge/Appium-EE376D?style=for-the-badge" alt="Appium" />
+  <img src="https://img.shields.io/badge/TestNG-FF6F00?style=for-the-badge" alt="TestNG" />
+  <img src="https://img.shields.io/badge/Cucumber-23D96C?style=for-the-badge" alt="Cucumber" />
+  <img src="https://img.shields.io/badge/REST_Assured-6DB33F?style=for-the-badge" alt="REST Assured" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
+  <img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white" alt="Jenkins" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/BrowserStack-E4512B?style=for-the-badge" alt="BrowserStack" />
+  <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
 </p>
 
-- **Mobile and web:** Appium, Selenium WebDriver, Java, TestNG, Cucumber, Page Object Model
-- **API:** REST Assured, Postman, Charles Proxy
-- **CI/CD:** Jenkins, Git/GitHub, Docker, BrowserStack
-- **GenAI in QA:** AI agents, LLMs, and prompt engineering for test generation
-- **Practices:** Agile, Jira defect tracking, root cause analysis
+- **Mobile & Web Automation:** Appium, Selenium WebDriver, Java, TestNG, Cucumber, Page Object Model
+- **API Testing:** REST Assured, Postman, Charles Proxy
+- **CI/CD & Tools:** Jenkins, Git, Docker, BrowserStack
+- **GenAI in QA:** AI Agents, LLMs, Prompt Engineering for test generation
+- **Practices:** Agile, Jira, Root Cause Analysis, Test Strategy
 
 ---
 
-## 🤝 Let's Connect
+## 🎯 What I’m Looking For
 
-I'm open to **SDET and QA Automation** roles. If your team is hiring, I'd appreciate a referral or a quick chat.
+- SDET / QA Automation Engineer roles
+- Opportunities involving **Selenium + Appium + API Automation/Manual**
+- Product-based or high-growth environments
+- Open to relocation across India
 
-📫 **105sunil2000@gmail.com** · [LinkedIn](https://www.linkedin.com/in/sunil-kumar-012a53218/) · [LeetCode](https://leetcode.com/sunil666/) · [GeeksforGeeks](https://www.geeksforgeeks.org/user/its_sunil/) · [All repositories](https://github.com/sunil-kumar02?tab=repositories)
+---
+
+## 🤝 Let’s Connect
+
+I’m actively looking for **SDET and QA Automation/Manual** opportunities.  
+If your team is hiring or you can refer me, I’d really appreciate it.
+
+📫 **105sunil2000@gmail.com**  
+🔗 [LinkedIn](https://www.linkedin.com/in/sunil-kumar-012a53218/)  
+📄 [Resume](https://drive.google.com/file/d/1MgbjsCZ17Uvfg4mKfTSx79kh4pk6uNIY/view?usp=sharing)  
+💻 [LeetCode](https://leetcode.com/sunil666/) · [GeeksforGeeks](https://www.geeksforgeeks.org/user/its_sunil/)
 
 ⚡ Fun fact: I enjoy bike riding 🏍️, volleyball 🏐, and cooking 🍳.
 
@@ -93,4 +124,8 @@ I'm open to **SDET and QA Automation** roles. If your team is hiring, I'd apprec
 </p>
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=sunil-kumar02&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c9a7,100:0e75b6&height=100&section=footer" alt="Footer" />
 </p>
