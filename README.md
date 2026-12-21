@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:00c9a7&height=180&section=header&text=Sunil%20Kumar%20Patel&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=SDET%20%7C%20Test%20Automation%20%7C%20API%20Testing%20%7C%20AI-Powered%20QA&descSize=16&descAlignY=60" alt="Header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:00c9a7&height=180&section=header&text=Sunil%20Kumar%20Patel&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=SDET%20%7C%20Manual%20%2B%20Automation%20Testing%20%7C%20API%20Testing%20%7C%20AI-Powered%20QA&descSize=15&descAlignY=60" alt="Header" />
 </p>
 
-<h3 align="center">🟢 Open to Referrals & Full-time Opportunities – SDET / QA Automation/Manual</h3>
+<h3 align="center">🟢 Open to Referrals & Full-time Opportunities – SDET / QA (Manual + Automation)</h3>
 
 <p align="center">
   <em>I build reliable automation frameworks that catch bugs before users do, and I leverage GenAI to accelerate QA.</em>
@@ -14,27 +14,27 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/sunil-kumar-012a53218/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:105sunil2000@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>  <a href="https://drive.google.com/file/d/18wz10zb8wknQWiD8sDMjqrZVrmSSLBqf/view?usp=drivesdk"><img src="https://img.shields.io/badge/Resume-View-FF8C00?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume" /></a>
+  <a href="mailto:105sunil2000@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://drive.google.com/file/d/18wz10zb8wknQWiD8sDMjqrZVrmSSLBqf/view?usp=drivesdk"><img src="https://img.shields.io/badge/Resume-View-FF8C00?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume" /></a>
 </p>
 
 ---
 
 ## 🔵 About Me
 
-SDET with **2.10+ years** of hands-on experience in **Web, Mobile, and API Automation**.
+SDET with **2.10+ years** of hands-on experience in **Manual Testing, Web, Mobile, and API Automation**.
 
 Currently working at **Snapdeal** (May 2024 – Present), where I:
 - Design, develop, and maintain automation frameworks using **Selenium, Appium, and REST Assured**
 - Reduced manual testing effort by **~60%** through robust API automation
 - Built GenAI-powered test case generation that improved productivity by **~60%**
 - Perform end-to-end testing across Web, Mobile, and Backend services
+- Perform **Manual Testing** (Functional, Regression, Smoke, Sanity & Exploratory)
 - Integrate automation suites with **Jenkins** and contribute to CI/CD pipelines
 - Collaborate with developers for root cause analysis and faster defect resolution
 
 **📍 Location:** India (Open to relocate)  
-**⏱️ Notice Period:** 30
+**⏱️ Notice Period:** 30 Days  
 **📫 Email:** 105sunil2000@gmail.com  
 **🔗 LinkedIn:** [linkedin.com/in/sunil-kumar-012a53218](https://www.linkedin.com/in/sunil-kumar-012a53218/)
 
@@ -44,11 +44,12 @@ Currently working at **Snapdeal** (May 2024 – Present), where I:
 
 | Area                              | Result                          |
 |-----------------------------------|---------------------------------|
-| API Automation (REST Assured)     | ~70% less manual testing effort |
+| Manual + Automation Testing       | End-to-end ownership            |
+| API Automation (REST Assured)     | ~60% less manual testing effort |
 | GenAI-driven Test Creation        | ~60% higher productivity        |
-| Overall Experience                | 2.10+ years                |
-| Domains                           | E-commerce (Snapdeal)           |
-| Open to                           | SDET / QA Automation roles      |
+| Overall Experience                | 2.10+ years                     |
+| Domain                            | E-commerce (Snapdeal)           |
+| Open to                           | SDET / QA (Manual + Automation) |
 
 ---
 
@@ -87,6 +88,7 @@ REST Assured based framework that captures response times and calculates Average
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
 </p>
 
+- **Manual Testing:** Functional, Regression, Smoke, Sanity, Exploratory, Test Case Design & Execution
 - **Mobile & Web Automation:** Appium, Selenium WebDriver, Java, TestNG, Cucumber, Page Object Model
 - **API Testing:** REST Assured, Postman, Charles Proxy
 - **CI/CD & Tools:** Jenkins, Git, Docker, BrowserStack
@@ -97,8 +99,8 @@ REST Assured based framework that captures response times and calculates Average
 
 ## 🎯 What I’m Looking For
 
-- SDET / QA Automation Engineer roles
-- Opportunities involving **Selenium + Appium + API Automation/Manual**
+- SDET / QA Engineer roles (Manual + Automation)
+- Opportunities involving **Selenium + Appium + API Automation**
 - Product-based or high-growth environments
 - Open to relocation across India
 
@@ -106,12 +108,12 @@ REST Assured based framework that captures response times and calculates Average
 
 ## 🤝 Let’s Connect
 
-I’m actively looking for **SDET and QA Automation/Manual** opportunities.  
+I’m actively looking for **SDET and QA (Manual + Automation)** opportunities.  
 If your team is hiring or you can refer me, I’d really appreciate it.
 
 📫 **105sunil2000@gmail.com**  
 🔗 [LinkedIn](https://www.linkedin.com/in/sunil-kumar-012a53218/)  
-📄 [Resume](https://drive.google.com/file/d/1MgbjsCZ17Uvfg4mKfTSx79kh4pk6uNIY/view?usp=sharing)  
+📄 [Resume](https://drive.google.com/file/d/18wz10zb8wknQWiD8sDMjqrZVrmSSLBqf/view?usp=drivesdk)  
 💻 [LeetCode](https://leetcode.com/sunil666/) · [GeeksforGeeks](https://www.geeksforgeeks.org/user/its_sunil/)
 
 ⚡ Fun fact: I enjoy bike riding 🏍️, volleyball 🏐, and cooking 🍳.
@@ -122,6 +124,7 @@ If your team is hiring or you can refer me, I’d really appreciate it.
   <img src="https://github-readme-stats.vercel.app/api?username=sunil-kumar02&show_icons=true&theme=tokyonight&hide_border=true" height="160" alt="GitHub Stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs?username=sunil-kumar02&layout=compact&theme=tokyonight&hide_border=true" height="160" alt="Top Languages" />
 </p>
+
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=sunil-kumar02&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
